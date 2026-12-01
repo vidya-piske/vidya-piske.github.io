@@ -16,7 +16,7 @@ const inter = Inter({
 export const metadata: Metadata = {
   title: "Vidya Piske · Frontend Engineer",
   description:
-    "Frontend Engineer with 4.8 years building customer-facing products in React, Next.js and TypeScript.",
+    "Frontend Engineer with 4.7 years building customer-facing products in React, Next.js and TypeScript.",
   openGraph: {
     title: "Vidya Piske · Frontend Engineer",
     description: "I build things for the web that people love using.",

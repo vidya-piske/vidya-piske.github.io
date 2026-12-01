@@ -6,7 +6,7 @@ export const profile = {
   firstName: "Vidya",
   role: "Frontend Engineer",
   location: "Hyderabad, India",
-  years: "4.8",
+  years: "4.7",
   email: "vidyapiske123@gmail.com",
   linkedin: "https://linkedin.com/in/vidyapiske",
   github: "https://github.com/vidya-piske",
@@ -14,7 +14,7 @@ export const profile = {
 } as const;
 
 export const stats = [
-  { value: "4.8", label: "years building UI" },
+  { value: "4.7", label: "years building UI" },
   { value: "15+", label: "production features shipped" },
   { value: "80+", label: "bugs caught before release" },
 ] as const;
